@@ -1,0 +1,21 @@
+{
+  "name": "shopnext-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "next-auth": "^4.24.14",
+    "react": "latest",
+    "react-dom": "latest",
+    "sass": "^1.99.0",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14"
+  }
+}
